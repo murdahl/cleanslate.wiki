@@ -39,17 +39,15 @@ Triggerpunkt - Gaminfication
 - Github
 
 Teknologi
-- HTML5 med CSS
-- Java Script med Angular
-- Type Script
-- Innlogging med Facebook og/eller google
+- Java Script og Native apps for mobil
+- Innlogging med Facebook og/eller google (for å kunne drive venne leaderboards)
 - Kart kan fås flere steder
--   Stack Overflow - tec hjelp
-- Skyservere brukes som database for å samle og strukturere all info, rammeverk, koding, matematikken, brukerinfo med mer. appen henter informasjonen den trenger fra databasen.
+- Backend ligger nå på: http://cleanslateapp.herokuapp.com/
 - Hente data fra: https://www.oslo.kommune.no/avfall-og-gjenvinning/hvordan-kildesortere-i-oslo/#gref
 
 Business:
 - Hypotetisk overtakelse av/partner med Rusken dvs. bymiljøetaten
+- Lage "rydde-events" etter store happenings som 5-mila i kollen, xgames etc.
 - Big Data - brukerinfo fra innsamling av søppel eller lignende. 
 - søke om støtte skattefunn/innovasjon Norge
 - Blockchain - Empower.. - Nordic ocean Watch
