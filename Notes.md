@@ -1,5 +1,17 @@
 2# cleanslate
 For å gjøre gatene renere
+Pre meeting, Iver og Emil, mandag 18.06:
+Forslag agenda:
+1. Utvikling: Har vi behov for å leie inn personell eller innkjøp av utstyr til utvikling. Kan være aktuelt å 
+   søke om støtte Innovasjon Norge (Om vi skal søke støtte, må vi registrere foretak)
+2. MVP: Velge 3-4 funksjoner for v1 og hvordan de skal fungere og se ut.
+  - Forslag viktige funksjoner: 1. Registrering og verifisering av miljøstasjoner. 2. Registrering og 
+    verifisering av områder med mye avfall. 3. Registrering av plukket avfall (bilde, men uten gjenkjenning, 
+    legger til forslag, slik at bruker selv kan velge hva avfallet er; flaske, is-papir, glass, plastposer, 
+    annet)
+3. Fordeling av arbeid, legge inn oppgaver i Scrum board.
+4. Lage plan og oppfølging framover.
+5. Møtemuligheter Juli: Emil uke 28.
 
 1. møte 06.06
 2. møte planlagt mandag 11./onsdag 13.
